@@ -1,0 +1,1 @@
+If you run an ansible fleet, you can use [issmirnov.hound](https://galaxy.ansible.com/issmirnov/hound/). Sample playbook in the [README](https://github.com/issmirnov/ansible-role-hound/blob/master/README.md#example-playbook).
